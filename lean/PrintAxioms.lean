@@ -1,0 +1,36 @@
+-- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
+module
+
+import LocalRicciScalar4D
+
+-- Part 1: 8 Unconditional Pure-Mathlib Core Engines
+#print axioms LocalRicciScalar4D.lem_A1_ims_gradient_and_entropy_localization
+#print axioms LocalRicciScalar4D.thm_2_2_simon_gronwall_ode_and_algebraic_closure
+#print axioms LocalRicciScalar4D.prop_B2_volume_packing_compactness_and_collar_barrier
+#print axioms LocalRicciScalar4D.thm_2_1_quantifier_chain_and_chebyshev_tightness
+#print axioms LocalRicciScalar4D.thm_1_1_1_2_singular_set_equality_and_pseudolocality_gap
+#print axioms LocalRicciScalar4D.lem_5_1_o4_free_action_in_so4_and_equivariant_vanishing
+#print axioms LocalRicciScalar4D.thm_2_1_so4_orbifold_cone_injectivity_bound
+#print axioms LocalRicciScalar4D.lem_5_1_D2_satake_excision_limit_and_ray_avoidance
+
+-- Part 2: 2 Structural Interface Inhabitation Witnesses
+#print axioms LocalRicciScalar4D.nv_all_individual_inputs
+#print axioms LocalRicciScalar4D.nv_joint_all_inputs
+
+-- Part 3: 8 Abstract Conditional-Implication Deductions
+#check @LocalRicciScalar4D.thm_2_1_local_discreteness
+#print axioms LocalRicciScalar4D.thm_2_1_local_discreteness
+#check @LocalRicciScalar4D.thm_2_2_local_l2_curvature_bound
+#print axioms LocalRicciScalar4D.thm_2_2_local_l2_curvature_bound
+#check @LocalRicciScalar4D.thm_1_4_local_discreteness_and_l2_bound
+#print axioms LocalRicciScalar4D.thm_1_4_local_discreteness_and_l2_bound
+#check @LocalRicciScalar4D.thm_3_1_localized_bubble_tree_elimination
+#print axioms LocalRicciScalar4D.thm_3_1_localized_bubble_tree_elimination
+#check @LocalRicciScalar4D.thm_1_1_local_scalar_blowup
+#print axioms LocalRicciScalar4D.thm_1_1_local_scalar_blowup
+#check @LocalRicciScalar4D.thm_1_2_complete_noncompact_extension
+#print axioms LocalRicciScalar4D.thm_1_2_complete_noncompact_extension
+#check @LocalRicciScalar4D.lem_5_1_orbifold_cgb_and_global_l2
+#print axioms LocalRicciScalar4D.lem_5_1_orbifold_cgb_and_global_l2
+#check @LocalRicciScalar4D.thm_1_3_closed_four_orbifold_extension
+#print axioms LocalRicciScalar4D.thm_1_3_closed_four_orbifold_extension

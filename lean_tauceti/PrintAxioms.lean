@@ -1,0 +1,44 @@
+-- Copyright (C) Dave Goel 2026--now. Licensed under the Apache License 2.0; see LICENSE.
+module
+
+import LocalRicciScalar4DTauCeti
+
+-- 1. Four-Dimensional Smooth Riemannian Curvature Contractions & Basis Independence (12 theorems)
+#print axioms LocalRicciScalar4DTauCeti.ricNormSq_eq_of_orthonormalBasis
+#print axioms LocalRicciScalar4DTauCeti.rmNormSq_eq_of_orthonormalBasis
+#print axioms LocalRicciScalar4DTauCeti.rmRicRicContraction_eq_of_orthonormalBasis
+#print axioms LocalRicciScalar4DTauCeti.ricTracelessNormSq_eq_of_orthonormalBasis
+#print axioms LocalRicciScalar4DTauCeti.ricNormSq_le_card_sub_one_mul_rmNormSq
+#print axioms LocalRicciScalar4DTauCeti.ricNormSq_le_three_and_four_mul_rmNormSq_4d
+#print axioms LocalRicciScalar4DTauCeti.ricNormSq_eq_ricTracelessNormSq_add_scalar_sq_div
+#print axioms LocalRicciScalar4DTauCeti.scalarCurvature_bounds_4d
+#print axioms LocalRicciScalar4DTauCeti.abs_rmRicRicContraction_le
+#print axioms LocalRicciScalar4DTauCeti.rmRicRicContraction_le_simon_young
+#print axioms LocalRicciScalar4DTauCeti.simon_eq_2_15_on_manifold
+#print axioms LocalRicciScalar4DTauCeti.constant_curvature_4d_sharpness
+
+-- 2. Wasserstein W₁ Embedding, Anchor Bounds & Second-Moment Compactness (10 theorems)
+#print axioms LocalRicciScalar4DTauCeti.isometry_diracW1
+#print axioms LocalRicciScalar4DTauCeti.edist_diracW1_eq_lintegral
+#print axioms LocalRicciScalar4DTauCeti.lipschitzWith_one_wasserstein_anchor_dist
+#print axioms LocalRicciScalar4DTauCeti.anchor_dist_triangle_three_term
+#print axioms LocalRicciScalar4DTauCeti.spatial_ball_from_phi_and_anchor
+#print axioms LocalRicciScalar4DTauCeti.setLIntegral_edist_tail_le_div_of_second_moment
+#print axioms LocalRicciScalar4DTauCeti.isCompact_closure_w1_of_uniform_second_moment
+#print axioms LocalRicciScalar4DTauCeti.exists_w1_subseq_of_uniform_variance_and_bounded_centers
+#print axioms LocalRicciScalar4DTauCeti.exists_anchored_center_of_first_moment_and_pairwise_variance
+#print axioms LocalRicciScalar4DTauCeti.exists_w1_subseq_of_first_moment_anchor_and_pairwise_variance
+
+-- 3. Hopf–Rinow Properness, Exhaustions, Minimizing Geodesics & Riemannian W₁ Compactness (6 theorems)
+#print axioms LocalRicciScalar4DTauCeti.properSpace_of_complete_riemannian
+#print axioms LocalRicciScalar4DTauCeti.isCompact_closed_subset_closedBall_of_complete_riemannian
+#print axioms LocalRicciScalar4DTauCeti.exists_compact_exhaustion_of_complete_riemannian
+#print axioms LocalRicciScalar4DTauCeti.exists_minimizing_geodesic_of_complete_riemannian
+#print axioms LocalRicciScalar4DTauCeti.complete_riemannian_w1_compactness_of_uniform_variance
+#print axioms LocalRicciScalar4DTauCeti.complete_riemannian_w1_compactness_of_anchor_and_pairwise_variance
+
+-- 4. Parabolic Drift Minimum Principle, Comparison & Uniqueness on Compact Cylinders (4 theorems)
+#print axioms LocalRicciScalar4DTauCeti.scalar_supersolution_lower_bound_on_compact_cylinder
+#print axioms LocalRicciScalar4DTauCeti.scalar_supersolution_lower_bound_4d_euclidean
+#print axioms LocalRicciScalar4DTauCeti.parabolic_drift_comparison_on_compact_cylinder
+#print axioms LocalRicciScalar4DTauCeti.parabolic_drift_uniqueness_on_compact_cylinder

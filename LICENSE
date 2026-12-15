@@ -1,0 +1,13 @@
+Preprint manuscript and figures (paper/Goel_local_ricci_scalar_4d.pdf,
+paper/P_151A_v1.12.tex, figs/fig1_4d_ricci_scalar_landscape.pdf,
+figs/fig2_collar_cgb_localization.pdf, figs/fig3_orbifold_stopped_tree.pdf):
+All rights reserved.
+Copyright (c) 2026 Dave Goel.
+No permission is granted to redistribute, modify, or create derivative works
+without prior written permission of the author, except as permitted by the
+hosting platform's public preprint terms.
+
+Lean 4 formalization, Lake Comparator files, and TauCeti companion
+(lean/, comparator/, lean_tauceti/):
+Copyright (C) Dave Goel 2026–now.
+Licensed under the Apache License, Version 2.0. See lean/LICENSE (and lean_tauceti/LICENSE) for the full text.

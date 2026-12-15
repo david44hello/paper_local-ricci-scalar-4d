@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you cite this preprint or formalization, please use the metadata below."
+type: article
+title: "Local Scalar-Curvature Bounds Force Smooth Extension in Four-Dimensional Ricci Flow"
+authors:
+  - family-names: "Goel"
+    given-names: "Dave"
+    orcid: "https://orcid.org/0009-0008-7568-1943"
+date-released: "2026-12-15"
+version: "1.12"
+url: "https://github.com/david44hello/paper_local-ricci-scalar-4d"
+keywords:
+  - "Ricci flow"
+  - "four-dimensional Ricci flow"
+  - "local scalar curvature bound"
+  - "smooth extension"
+  - "orbifold singularities"
+  - "Lean 4 formalization"

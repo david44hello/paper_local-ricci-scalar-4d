@@ -1,0 +1,30 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "LocalRicciScalar4D",
+  "definition_names": [],
+  "theorem_names": [
+    "LocalRicciScalar4D.lem_A1_ims_gradient_and_entropy_localization",
+    "LocalRicciScalar4D.thm_2_2_simon_gronwall_ode_and_algebraic_closure",
+    "LocalRicciScalar4D.prop_B2_volume_packing_compactness_and_collar_barrier",
+    "LocalRicciScalar4D.thm_2_1_quantifier_chain_and_chebyshev_tightness",
+    "LocalRicciScalar4D.thm_1_1_1_2_singular_set_equality_and_pseudolocality_gap",
+    "LocalRicciScalar4D.lem_5_1_o4_free_action_in_so4_and_equivariant_vanishing",
+    "LocalRicciScalar4D.thm_2_1_so4_orbifold_cone_injectivity_bound",
+    "LocalRicciScalar4D.lem_5_1_D2_satake_excision_limit_and_ray_avoidance",
+    "LocalRicciScalar4D.nv_all_individual_inputs",
+    "LocalRicciScalar4D.nv_joint_all_inputs",
+    "LocalRicciScalar4D.thm_2_1_local_discreteness",
+    "LocalRicciScalar4D.thm_2_2_local_l2_curvature_bound",
+    "LocalRicciScalar4D.thm_1_4_local_discreteness_and_l2_bound",
+    "LocalRicciScalar4D.thm_3_1_localized_bubble_tree_elimination",
+    "LocalRicciScalar4D.thm_1_1_local_scalar_blowup",
+    "LocalRicciScalar4D.thm_1_2_complete_noncompact_extension",
+    "LocalRicciScalar4D.lem_5_1_orbifold_cgb_and_global_l2",
+    "LocalRicciScalar4D.thm_1_3_closed_four_orbifold_extension"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}
