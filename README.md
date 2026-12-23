@@ -1,8 +1,12 @@
 # Local Scalar-Curvature Bounds Force Smooth Extension in Four-Dimensional Ricci Flow
 
-Preprint manuscript (`v2.00`), standalone pure-Mathlib Lean 4 (`v4.35.0`) formalization (`lean/` + `comparator/`), and additive `TauCeti` Lean 4 companion (`lean_tauceti/`) for:
+Preprint manuscript (`v3`), standalone pure-Mathlib Lean 4 (`v4.35.0`) formalization (`lean/` + `comparator/`), and additive `TauCeti` Lean 4 companion (`lean_tauceti/`) for:
 
-> **Dave Goel** (ORCID [0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943)), *Local Scalar-Curvature Bounds Force Smooth Extension in Four-Dimensional Ricci Flow* (December 15, 2026; Zenodo Concept DOI: [10.5281/zenodo.25245389](https://doi.org/10.5281/zenodo.25245389)).
+> **Dave Goel** (ORCID [0009-0008-7568-1943](https://orcid.org/0009-0008-7568-1943)), *Local Scalar-Curvature Bounds Force Smooth Extension in Four-Dimensional Ricci Flow* (Zenodo Concept DOI: [10.5281/zenodo.25245389](https://doi.org/10.5281/zenodo.25245389)).
+
+**Version:** v3  
+**Permanent record:** https://mathpreprints.org/ZCTSM.YHEFW  
+**Preprint (Zenodo, v3):** https://doi.org/10.5281/zenodo.25549160  
 
 > **Two-paper split & Lean archive crosswalk (`v2.00`):** Beginning with `v2.00`, this paper focuses exclusively on smooth 4-manifolds (Theorems 1.1–1.3, Appendices A–C, where `v2.00` Theorem 1.3 corresponds to former `v1.12` Theorem 1.4). The closed 4-orbifold theorem (former `v1.12` Theorem 1.3 / Section 5 / Appendix D) now appears as the standalone companion paper *Bounded Scalar Curvature Forces Smooth Extension on 4D Orbifolds* at [`david44hello/paper_four-orbifold-ricci-scalar`](https://github.com/david44hello/paper_four-orbifold-ricci-scalar). The verified Apache-2.0 Lean 4 archives (`lean/`, `comparator/`, `lean_tauceti/`) are preserved byte-for-byte intact and continue to serve both papers; the original combined `v1.12` preprint remains archived at tag `v1.12`.
 
@@ -10,17 +14,21 @@ Preprint manuscript (`v2.00`), standalone pure-Mathlib Lean 4 (`v4.35.0`) formal
 
 ## Preprint (`paper/` & `figs/`)
 
-- [`paper/P_151A_P1_v2.00_2b0d37da.pdf`](paper/P_151A_P1_v2.00_2b0d37da.pdf) — Preprint PDF (`v2.00`, `35` pages, US Letter).
-- [`paper/P_151A_P1_v2.00.tex`](paper/P_151A_P1_v2.00.tex) — Clean standalone LaTeX source (compiles directly from `paper/` against `../figs/`).
+- [`paper/local_ricci_scalar_4d_v3.pdf`](paper/local_ricci_scalar_4d_v3.pdf) — Preprint PDF (`v3`, `36` pages, US Letter).
+- [`paper/local_ricci_scalar_4d_v3.tex`](paper/local_ricci_scalar_4d_v3.tex) — Clean standalone LaTeX source (with the figures in `paper/figs/`).
 - [`figs/`](figs/) — Figures 1–2 (`fig1_p1_local_4d_ricci_landscape.pdf`, `fig2_p1_collar_cgb_localization.pdf`).
 
 ---
 
-## Standalone Pure-Mathlib Lean 4 Verification (`lean/` & `comparator/`)
+## Lean 4 Verification
+
+Lean 4 source: https://github.com/david44hello/paper_local-ricci-scalar-4d/tree/v2.00/lean (checked with `lake comparator` using `nanoda` 0.4.32). 5 of 18 checked statements are proved unconditionally (general estimates about numbers and probability measures for Theorem 2.1, the rotation bound behind its injectivity estimate, linear algebra of freely acting orthogonal groups for the companion paper, and two consistency checks of the inputs on trivial data), and 13 (abstract versions of Theorems 1.1, 1.2, 1.3, 2.1, 2.2, and 3.1 and of two results of the companion paper, and five groups of proof steps, one of them for the companion paper) are proved from cited results and steps that the two papers prove by hand, which already contain main conclusions of Theorems 1.1, 1.3, 2.1, and 2.2, passed as theorem inputs (not formalized in Lean, and not custom Lean axioms). Theorems 1.1, 1.2, 1.3, 2.1, 2.2, and 3.1 are not formalized as stated.
+
+In more detail:
 
 The standalone pure-Mathlib library (`LocalRicciScalar4D`, Lean `v4.35.0` + Mathlib `v4.35.0`, `module` mode, `16` `.lean` files = `2,432` lines) verifies **`18` checked top-level declarations** against `comparator/Challenge.lean` using `lake comparator` and `nanoda 0.4.32`, with **zero `sorry`**, **zero custom axioms** (only Lean's three standard axioms `propext`, `Classical.choice`, `Quot.sound`), and **zero warnings**:
 
-- **`8` Unconditional Pure-Mathlib Core Engines (`UNCONDITIONAL-CORE`):**
+- **`8` core statements (`UNCONDITIONAL-CORE` in the claim map).** Numbers 1, 2, 3, 5, and 8 start in part from estimates that only the two papers prove, so the count above puts them into the second group:
   1. `lem_A1_ims_gradient_and_entropy_localization` — IMS quadratic partition gradient identity, pointwise splitting, Shannon/Gibbs `-log |s|`, and discrete `W`-functional lower bound from the supplied localization inequality.
   2. `thm_2_2_simon_gronwall_ode_and_algebraic_closure` — signed Simon–Young closure Eq. (2.15), differentiable coupled Gronwall ODE sup and truncated `L⁴` dissipation retaining `-F(t)` Eq. (2.20), and exact Chern–Gauss–Bonnet constants `C₁, C₂`.
   3. `prop_B2_volume_packing_compactness_and_collar_barrier` — metric compactness from uniform `ε`-packing, finiteness without accumulation in compact `K`, annulus gap selection, and IVT continuous-time collar barrier.
@@ -65,13 +73,13 @@ For Lake Comparator verification (including `nanoda 0.4.32`), see [comparator/RE
 
 | Path | Role |
 |---|---|
-| `paper/` | Preprint PDF (`v2.00`, `35` pages) and standalone LaTeX source (`P_151A_P1_v2.00.tex`) |
+| `paper/` | Preprint PDF (`v3`, `36` pages) and standalone LaTeX source |
 | `figs/` | Figures 1–2 (`fig1_p1_local_4d_ricci_landscape.pdf`, `fig2_p1_collar_cgb_localization.pdf`) |
 | `lean/` | Standalone pure-Mathlib Lean 4.35.0 formalization (`LocalRicciScalar4D`), `CLAIM_MAP.tsv`, `FROZEN_STATEMENTS_SHA256SUMS`, `PrintAxioms.lean`, `WHAT_TO_READ.md`, `AUDIT.md`, `LICENSE` |
 | `comparator/` | Lake Comparator challenge (`Challenge.lean`, `comparator.json`, `lakefile.toml`, `README.md`) |
 | `lean_tauceti/` | Additive `TauCeti`-backed Lean 4.35.0 companion (`LocalRicciScalar4DTauCeti`, `32` unconditional theorems + `5` public defs, `CLAIM_MAP.tsv`, `AUDIT.md`, `LICENSE`) |
 | `SHA256SUMS` | Root SHA-256 manifest for preprint, figures, metadata, and `lean/FROZEN_STATEMENTS_SHA256SUMS` |
-| `CITATION.cff` | Citation metadata (`v2.00`, Zenodo Concept DOI `10.5281/zenodo.25245389`) |
+| `CITATION.cff` | Citation metadata (Zenodo Concept DOI `10.5281/zenodo.25245389`) |
 | `LICENSE` | Dual-scope license (`All rights reserved` for `paper/` & `figs/`; Apache License 2.0 for `lean/`, `comparator/`, `lean_tauceti/`) |
 
 ---

@@ -1,4 +1,4 @@
-cff-version: 1.2.0
+cff-version: "v3"
 message: "If you cite this preprint or formalization, please use the metadata below."
 type: article
 title: "Local Scalar-Curvature Bounds Force Smooth Extension in Four-Dimensional Ricci Flow"
@@ -6,8 +6,8 @@ authors:
   - family-names: "Goel"
     given-names: "Dave"
     orcid: "https://orcid.org/0009-0008-7568-1943"
-date-released: "2026-12-15"
-version: "2.00"
+date-released: "2026-12-23"
+version: "v3"
 doi: "10.5281/zenodo.25245389"
 url: "https://github.com/david44hello/paper_local-ricci-scalar-4d"
 keywords:
